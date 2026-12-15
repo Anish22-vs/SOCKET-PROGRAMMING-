@@ -46,3 +46,23 @@ The UDP sender port varies on each run. Both TCP examples send plaintext. The wo
 
 - [Python Socket Programming HOWTO](https://docs.python.org/3/howto/sockets.html)
 - [Python threading documentation](https://docs.python.org/3/library/threading.html)
+
+## Screenshots
+
+### Complete demo output
+
+The output shows the TCP greeting and reply, the UDP datagram, and the threaded TCP server’s response on localhost. The final SSL line is a simulation.
+
+![Complete socket programming demo output in Programiz](screenshots/full_output.png)
+
+### TCP server and console
+
+![Python TCP server code and console output, with a recorder overlay](screenshots/code_and_output.png)
+
+### TCP client and UDP server
+
+![Python TCP client and UDP server code alongside the console output](screenshots/tcp_server_code.png)
+
+### UDP and threaded TCP results
+
+![UDP datagram and threaded TCP response shown in the console](screenshots/udp_and_multi_client_code.png)
